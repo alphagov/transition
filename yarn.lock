@@ -167,10 +167,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"jasmine-core@npm:^7.0.2":
-  version: 7.0.2
-  resolution: "jasmine-core@npm:7.0.2"
-  checksum: fdb7c19264137f8b89f2becbaf4608f46b05dbc831777ab7d1f7ca3104ae6df10599c7b81049fec171392cfbe5c84fcd59af48480be6113846787ec03ada1b78
+"jasmine-core@npm:^7.1.0":
+  version: 7.1.0
+  resolution: "jasmine-core@npm:7.1.0"
+  checksum: 31319669f99d3e2d0e9a3137569b9860c066a1b49c195b1de3e60c78b2a3f2f793a38b85adc531a9d5f10d29c9d33d9a40d36550947212c4387ca3a6c94ccdf9
   languageName: node
   linkType: hard
 
@@ -409,7 +409,7 @@ __metadata:
   resolution: "transition@workspace:."
   dependencies:
     jasmine-browser-runner: ^5.0.0
-    jasmine-core: ^7.0.2
+    jasmine-core: ^7.1.0
   languageName: unknown
   linkType: soft
 
