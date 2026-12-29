@@ -150,20 +150,20 @@ __metadata:
   languageName: node
   linkType: hard
 
-"jasmine-browser-runner@npm:^5.0.0":
-  version: 5.0.0
-  resolution: "jasmine-browser-runner@npm:5.0.0"
+"jasmine-browser-runner@npm:^5.1.0":
+  version: 5.1.0
+  resolution: "jasmine-browser-runner@npm:5.1.0"
   dependencies:
     "@jasminejs/reporters": ^1.1.0
     ejs: ^6.0.1
-    glob: ^10.2.2 || ^11.0.3 || ^12.0.0 || ^13.0.0
+    glob: ^10.2.2 || ^11.0.3 || ^12.0.0 || ^13.0.0 || ^14.0.0
     selenium-webdriver: ^4.12.0
     serve-static: ^2.2.0
   peerDependencies:
     jasmine-core: ^7.0.0
   bin:
     jasmine-browser-runner: bin/jasmine-browser-runner
-  checksum: 3395fa728ebdbd4743c76cd842e024453e5a5cbc5328deec15c113762da0a54b2133cf008d4abe692d092cbdcf45f5ec876cae23f27dd14ceb1d3bdfb547eff4
+  checksum: d0a165d8bcb940f22464e887e598e4f35b9811f1f6b4d0e3db08213656ab4691506b27addb5d9445c14cdc9d278c0a5a248ae7bdde505c6d0e002570bf73de29
   languageName: node
   linkType: hard
 
@@ -408,7 +408,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "transition@workspace:."
   dependencies:
-    jasmine-browser-runner: ^5.0.0
+    jasmine-browser-runner: ^5.1.0
     jasmine-core: ^7.1.0
   languageName: unknown
   linkType: soft
